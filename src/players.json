@@ -1,6 +1,7 @@
 [
-             {
+  {
     "name": "HxckusedLins",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "LT4",
@@ -12,8 +13,9 @@
       "SMP": "-"
     }
   },
-             {
+  {
     "name": "headstry_",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "HT4",
@@ -25,8 +27,9 @@
       "SMP": "-"
     }
   },
-             {
+  {
     "name": "Tad4sh1_",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "-",
@@ -38,8 +41,9 @@
       "SMP": "-"
     }
   },
-             {
+  {
     "name": "W1r3t_05",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "-",
@@ -51,8 +55,9 @@
       "SMP": "-"
     }
   },
-            {
+  {
     "name": "DygganASMR",
+    "region": "NA",
     "modes": {
       "UHC": "HT5",
       "SWORD": "LT4",
@@ -64,8 +69,9 @@
       "SMP": "-"
     }
   },
-            {
+  {
     "name": "D8row3199",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "-",
@@ -77,8 +83,9 @@
       "SMP": "-"
     }
   },
-            {
-    "name": "vryzvm           ",
+  {
+    "name": "vryzvm",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "-",
@@ -90,8 +97,9 @@
       "SMP": "-"
     }
   },
-           {
+  {
     "name": "lvmie",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "-",
@@ -103,8 +111,9 @@
       "SMP": "-"
     }
   },
-            {
+  {
     "name": "Darlaihk",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "-",
@@ -116,8 +125,9 @@
       "SMP": "-"
     }
   },
-            {
+  {
     "name": "Dstri",
+    "region": "NA",
     "modes": {
       "UHC": "LT4",
       "SWORD": "LT4",
@@ -129,8 +139,9 @@
       "SMP": "-"
     }
   },
-            {
+  {
     "name": "SrLocuras",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "-",
@@ -142,8 +153,9 @@
       "SMP": "-"
     }
   },
-           {
+  {
     "name": "Marcelab21",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "-",
@@ -155,8 +167,9 @@
       "SMP": "-"
     }
   },
-           {
+  {
     "name": "iDylan",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "-",
@@ -168,8 +181,9 @@
       "SMP": "-"
     }
   },
-           {
+  {
     "name": "FlaiteBestcl",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "-",
@@ -181,8 +195,9 @@
       "SMP": "-"
     }
   },
-           {
+  {
     "name": "KingSantiNew",
+    "region": "NA",
     "modes": {
       "UHC": "HT5",
       "SWORD": "HT4",
@@ -194,8 +209,9 @@
       "SMP": "-"
     }
   },
-          {
+  {
     "name": "BR1_Tulachika",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "-",
@@ -207,8 +223,9 @@
       "SMP": "-"
     }
   },
-          {
+  {
     "name": "bananinoq",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "HT5",
@@ -220,8 +237,9 @@
       "SMP": "-"
     }
   },
-          {
+  {
     "name": "ToitoSBM",
+    "region": "NA",
     "modes": {
       "UHC": "HT5",
       "SWORD": "HT5",
@@ -233,8 +251,9 @@
       "SMP": "-"
     }
   },
-         {
+  {
     "name": "zetapee",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "-",
@@ -246,8 +265,9 @@
       "SMP": "-"
     }
   },
-         {
+  {
     "name": "JonSnowZz",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "-",
@@ -259,8 +279,9 @@
       "SMP": "-"
     }
   },
-         {
+  {
     "name": "iTussinho",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "LT3",
@@ -272,8 +293,9 @@
       "SMP": "-"
     }
   },
-        {
+  {
     "name": "Jam3r1246",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "-",
@@ -285,8 +307,9 @@
       "SMP": "-"
     }
   },
-       {
+  {
     "name": "siemprelloro",
+    "region": "NA",
     "modes": {
       "UHC": "LT4",
       "SWORD": "LT5",
@@ -298,8 +321,9 @@
       "SMP": "-"
     }
   },
-      {
+  {
     "name": "iGoatzz",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "LT4",
@@ -311,8 +335,9 @@
       "SMP": "-"
     }
   },
-     {
+  {
     "name": "YoPeroLageado",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "LT5",
@@ -324,21 +349,9 @@
       "SMP": "-"
     }
   },
-     {
+  {
     "name": "PolloDRokys",
-    "modes": {
-      "UHC": "UHC",
-      "SWORD": "LT4",
-      "AXE": "-",
-      "DIAPOT": "-",
-      "NETHPOT": "-",
-      "MAZO": "-",
-      "CRYSTAL": "-",
-      "SMP": "-"
-    }
-  },
-     {
-    "name": "BastilzeriaNN",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "LT4",
@@ -350,8 +363,23 @@
       "SMP": "-"
     }
   },
-     {
+  {
+    "name": "BastilzeriaNN",
+    "region": "NA",
+    "modes": {
+      "UHC": "-",
+      "SWORD": "LT4",
+      "AXE": "-",
+      "DIAPOT": "-",
+      "NETHPOT": "-",
+      "MAZO": "-",
+      "CRYSTAL": "-",
+      "SMP": "-"
+    }
+  },
+  {
     "name": "ItsPuchenkoYT",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "-",
@@ -363,8 +391,9 @@
       "SMP": "-"
     }
   },
-     {
+  {
     "name": "Brtxns_",
+    "region": "NA",
     "modes": {
       "UHC": "LT4",
       "SWORD": "-",
@@ -376,8 +405,9 @@
       "SMP": "-"
     }
   },
-     {
+  {
     "name": "Zeycristo",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "HT4",
@@ -389,8 +419,9 @@
       "SMP": "-"
     }
   },
-    {
+  {
     "name": "egox_",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "HT5",
@@ -402,8 +433,9 @@
       "SMP": "-"
     }
   },
-    {
+  {
     "name": "elpapadeLgang_",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "LT4",
@@ -415,8 +447,9 @@
       "SMP": "-"
     }
   },
-    {
+  {
     "name": "Arkana79_",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "HT5",
@@ -428,8 +461,9 @@
       "SMP": "-"
     }
   },
-    {
+  {
     "name": "Resuelve",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "LT3",
@@ -441,8 +475,9 @@
       "SMP": "-"
     }
   },
-   {
+  {
     "name": "CheaterPlayer",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "-",
@@ -456,6 +491,7 @@
   },
   {
     "name": "corteizdeorojeje",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "LT3",
@@ -466,9 +502,10 @@
       "CRYSTAL": "-",
       "SMP": "-"
     }
-  },      
-        {
+  },
+  {
     "name": "nebulizado",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "LT4",
@@ -480,8 +517,9 @@
       "SMP": "-"
     }
   },
-        {
+  {
     "name": "abrahamgd",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "LT5",
@@ -493,8 +531,9 @@
       "SMP": "-"
     }
   },
-        {
+  {
     "name": "nexzv",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "HT4",
@@ -506,8 +545,9 @@
       "SMP": "-"
     }
   },
-        {
+  {
     "name": "clownnygirl",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "LT3",
@@ -519,8 +559,9 @@
       "SMP": "-"
     }
   },
-        {
+  {
     "name": "Maclies",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "LT5",
@@ -532,8 +573,9 @@
       "SMP": "-"
     }
   },
-        {
+  {
     "name": "ChiquiBedrock",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "LT4",
@@ -545,8 +587,9 @@
       "SMP": "-"
     }
   },
-        {
+  {
     "name": "tilinazoxz7",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "HT5",
@@ -558,8 +601,9 @@
       "SMP": "-"
     }
   },
-       {
+  {
     "name": "iKissMe_",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "LT3",
@@ -571,8 +615,9 @@
       "SMP": "-"
     }
   },
-       {
+  {
     "name": "3VeLyzz",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "LT3",
@@ -584,8 +629,9 @@
       "SMP": "-"
     }
   },
-       {
+  {
     "name": "iNyxza_",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "LT3",
@@ -597,8 +643,9 @@
       "SMP": "-"
     }
   },
-       {
+  {
     "name": "NowaDonPescado",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "HT4",
@@ -610,8 +657,9 @@
       "SMP": "-"
     }
   },
-       {
+  {
     "name": "JikkaiXu",
+    "region": "NA",
     "modes": {
       "UHC": "LT5",
       "SWORD": "-",
@@ -623,8 +671,9 @@
       "SMP": "-"
     }
   },
-      {
+  {
     "name": "anibal1597",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "LT3",
@@ -636,8 +685,9 @@
       "SMP": "-"
     }
   },
-      {
+  {
     "name": "gilipuertas",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "-",
@@ -649,8 +699,9 @@
       "SMP": "-"
     }
   },
-      {
+  {
     "name": "lacabrafer",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "HT5",
@@ -662,8 +713,9 @@
       "SMP": "-"
     }
   },
-      {
+  {
     "name": "Foller_MC",
+    "region": "NA",
     "modes": {
       "UHC": "LT3",
       "SWORD": "-",
@@ -675,8 +727,9 @@
       "SMP": "-"
     }
   },
-     {
+  {
     "name": "Serevyn_",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "-",
@@ -688,8 +741,9 @@
       "SMP": "-"
     }
   },
-    {
+  {
     "name": "Kleveri_",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "HT4",
@@ -700,9 +754,10 @@
       "CRYSTAL": "-",
       "SMP": "-"
     }
- },
-             {
+  },
+  {
     "name": "Dangeryoss_",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "LT5",
@@ -714,8 +769,9 @@
       "SMP": "-"
     }
   },
-             {
+  {
     "name": "jugador_pojav",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "LT5",
@@ -727,8 +783,9 @@
       "SMP": "-"
     }
   },
-            {
+  {
     "name": "FachexNob",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "-",
@@ -740,8 +797,9 @@
       "SMP": "-"
     }
   },
-           {
+  {
     "name": "sword_17",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "LT5",
@@ -753,8 +811,9 @@
       "SMP": "-"
     }
   },
-          {
+  {
     "name": "CldVx",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "LT3",
@@ -766,8 +825,9 @@
       "SMP": "-"
     }
   },
-          {
+  {
     "name": "bruxis2022",
+    "region": "NA",
     "modes": {
       "UHC": "HT4",
       "SWORD": "HT4",
@@ -779,8 +839,9 @@
       "SMP": "-"
     }
   },
-          {
+  {
     "name": "PopeRulin_",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "-",
@@ -792,8 +853,9 @@
       "SMP": "-"
     }
   },
-          {
+  {
     "name": "67_l",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "-",
@@ -805,8 +867,9 @@
       "SMP": "-"
     }
   },
-          {
+  {
     "name": "ItzMaybe9",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "-",
@@ -818,11 +881,12 @@
       "SMP": "-"
     }
   },
-         {
+  {
     "name": "JoshuaByoo",
+    "region": "NA",
     "modes": {
       "UHC": "-",
-      "SWORD": "LT4    ",
+      "SWORD": "LT4",
       "AXE": "-",
       "DIAPOT": "-",
       "NETHPOT": "-",
@@ -831,8 +895,9 @@
       "SMP": "-"
     }
   },
-         {
+  {
     "name": "67Bigmacqueque",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "-",
@@ -844,8 +909,9 @@
       "SMP": "-"
     }
   },
-         {
+  {
     "name": "mtkss1",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "-",
@@ -857,8 +923,9 @@
       "SMP": "-"
     }
   },
-         {
+  {
     "name": "zJasonMx",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "-",
@@ -870,8 +937,9 @@
       "SMP": "-"
     }
   },
-         {
+  {
     "name": "mtkks1",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "-",
@@ -883,8 +951,9 @@
       "SMP": "-"
     }
   },
-         {
+  {
     "name": "totitodiaa",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "LT3",
@@ -896,8 +965,9 @@
       "SMP": "-"
     }
   },
-         {
+  {
     "name": "HazyMend3r",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "HT5",
@@ -909,8 +979,9 @@
       "SMP": "-"
     }
   },
-         {
+  {
     "name": "ramiroxc",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "-",
@@ -922,8 +993,9 @@
       "SMP": "-"
     }
   },
-         {
+  {
     "name": "MaxiIsMyLover",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "-",
@@ -935,8 +1007,9 @@
       "SMP": "-"
     }
   },
-        {
+  {
     "name": "ImDzku_",
+    "region": "NA",
     "modes": {
       "UHC": "LT5",
       "SWORD": "LT5",
@@ -946,10 +1019,11 @@
       "MAZO": "-",
       "CRYSTAL": "LT5",
       "SMP": "LT5"
-        }
-    },
-       {
+    }
+  },
+  {
     "name": "DylannEz",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "-",
@@ -961,8 +1035,9 @@
       "SMP": "-"
     }
   },
-      {
+  {
     "name": "Thelegendavid27",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "-",
@@ -974,8 +1049,9 @@
       "SMP": "-"
     }
   },
-     {
+  {
     "name": "pvp_angello",
+    "region": "NA",
     "modes": {
       "UHC": "HT5",
       "SWORD": "-",
@@ -987,8 +1063,9 @@
       "SMP": "-"
     }
   },
-     {
+  {
     "name": "bufonhz",
+    "region": "NA",
     "modes": {
       "UHC": "HT4",
       "SWORD": "-",
@@ -1000,8 +1077,9 @@
       "SMP": "-"
     }
   },
-   {
+  {
     "name": "Shafyx",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "-",
@@ -1013,8 +1091,9 @@
       "SMP": "-"
     }
   },
-             {
+  {
     "name": "LT_TaiwanConDrip",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "LT3",
@@ -1026,8 +1105,9 @@
       "SMP": "-"
     }
   },
-            {
+  {
     "name": "Ignorital72",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "LT3",
@@ -1039,8 +1119,9 @@
       "SMP": "-"
     }
   },
-            {
+  {
     "name": "Sloksy",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "HT4",
@@ -1052,8 +1133,9 @@
       "SMP": "-"
     }
   },
-          {
+  {
     "name": "GeovaPolo99",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "-",
@@ -1065,8 +1147,9 @@
       "SMP": "-"
     }
   },
-         {
+  {
     "name": "pizza0retrun",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "LT5",
@@ -1078,8 +1161,9 @@
       "SMP": "-"
     }
   },
-         {
+  {
     "name": "LeoLgVe",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "LT4",
@@ -1091,8 +1175,9 @@
       "SMP": "-"
     }
   },
-        {
+  {
     "name": "Atrapagemas",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "HT3",
@@ -1104,8 +1189,9 @@
       "SMP": "-"
     }
   },
-       {
+  {
     "name": "Kevlali",
+    "region": "NA",
     "modes": {
       "UHC": "LT4",
       "SWORD": "LT5",
@@ -1117,8 +1203,9 @@
       "SMP": "-"
     }
   },
-      {
+  {
     "name": "brtkz_mc",
+    "region": "NA",
     "modes": {
       "UHC": "LT4",
       "SWORD": "HT4",
@@ -1130,8 +1217,9 @@
       "SMP": "-"
     }
   },
-     {
+  {
     "name": "xuleriebestofsa",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "LT3",
@@ -1143,8 +1231,9 @@
       "SMP": "-"
     }
   },
-    {
+  {
     "name": "pepeprouwu",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "LT3",
@@ -1156,8 +1245,9 @@
       "SMP": "-"
     }
   },
-   {
+  {
     "name": "esteban445zz",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "HT5",
@@ -1169,8 +1259,9 @@
       "SMP": "-"
     }
   },
-             {
+  {
     "name": "Ldwss",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "-",
@@ -1182,8 +1273,9 @@
       "SMP": "-"
     }
   },
-            {
+  {
     "name": "iLythh_",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "LT4",
@@ -1195,8 +1287,9 @@
       "SMP": "-"
     }
   },
-           {
+  {
     "name": "ImSofiaLover",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "-",
@@ -1208,8 +1301,9 @@
       "SMP": "-"
     }
   },
-           {
+  {
     "name": "santicpvp",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "LT5",
@@ -1221,8 +1315,9 @@
       "SMP": "-"
     }
   },
-          {
+  {
     "name": "PablitoSixSeven",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "HT4",
@@ -1234,8 +1329,9 @@
       "SMP": "-"
     }
   },
-         {
+  {
     "name": "yNeoo",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "-",
@@ -1247,8 +1343,9 @@
       "SMP": "-"
     }
   },
-        {
+  {
     "name": "CherrrryBun",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "LT3",
@@ -1260,8 +1357,9 @@
       "SMP": "-"
     }
   },
-        {
+  {
     "name": "Mr_J",
+    "region": "NA",
     "modes": {
       "UHC": "LT5",
       "SWORD": "LT5",
@@ -1273,8 +1371,9 @@
       "SMP": "-"
     }
   },
-        {
+  {
     "name": "IdeasOrejas",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "-",
@@ -1286,8 +1385,9 @@
       "SMP": "-"
     }
   },
-       {
+  {
     "name": "Dyggan",
+    "region": "NA",
     "modes": {
       "UHC": "HT5",
       "SWORD": "LT4",
@@ -1299,8 +1399,9 @@
       "SMP": "-"
     }
   },
-      {
+  {
     "name": "Darinhooo",
+    "region": "NA",
     "modes": {
       "UHC": "LT5",
       "SWORD": "LT5",
@@ -1312,8 +1413,9 @@
       "SMP": "-"
     }
   },
-      {
+  {
     "name": "ifransw",
+    "region": "NA",
     "modes": {
       "UHC": "HT4",
       "SWORD": "-",
@@ -1325,8 +1427,9 @@
       "SMP": "-"
     }
   },
-     {
+  {
     "name": "zjotamc",
+    "region": "NA",
     "modes": {
       "UHC": "LT5",
       "SWORD": "HT5",
@@ -1338,8 +1441,9 @@
       "SMP": "-"
     }
   },
-     {
+  {
     "name": "bry_10",
+    "region": "NA",
     "modes": {
       "UHC": "LT5",
       "SWORD": "-",
@@ -1351,8 +1455,9 @@
       "SMP": "-"
     }
   },
-    {
+  {
     "name": "cocohz",
+    "region": "NA",
     "modes": {
       "UHC": "LT3",
       "SWORD": "LT3",
@@ -1364,8 +1469,9 @@
       "SMP": "-"
     }
   },
-   {
+  {
     "name": "SkibidiLousy",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "-",
@@ -1379,6 +1485,7 @@
   },
   {
     "name": "ImHenry__",
+    "region": "NA",
     "modes": {
       "UHC": "HT5",
       "SWORD": "HT4",
@@ -1392,6 +1499,7 @@
   },
   {
     "name": "AlgnEnParticular",
+    "region": "NA",
     "modes": {
       "UHC": "LT3",
       "SWORD": "-",
@@ -1405,6 +1513,7 @@
   },
   {
     "name": "zyeks",
+    "region": "NA",
     "modes": {
       "UHC": "HT4",
       "SWORD": "HT4",
@@ -1418,6 +1527,7 @@
   },
   {
     "name": "Matz15_",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "LT3",
@@ -1431,6 +1541,7 @@
   },
   {
     "name": "NovaJoe",
+    "region": "NA",
     "modes": {
       "UHC": "HT4",
       "SWORD": "HT4",
@@ -1444,6 +1555,7 @@
   },
   {
     "name": "sNeoo",
+    "region": "NA",
     "modes": {
       "UHC": "LT4",
       "SWORD": "-",
@@ -1457,6 +1569,7 @@
   },
   {
     "name": "Zkwre",
+    "region": "NA",
     "modes": {
       "UHC": "HT3",
       "SWORD": "-",
@@ -1468,8 +1581,9 @@
       "SMP": "-"
     }
   },
-   {
+  {
     "name": "ItzHuevoman",
+    "region": "NA",
     "modes": {
       "UHC": "-",
       "SWORD": "-",
