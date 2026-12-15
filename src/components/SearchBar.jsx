@@ -1,17 +1,24 @@
+import React, { useState } from "react";
+
 export default function SearchBar({ onSearch }) {
-  function handleKey(e) {
+  const [value, setValue] = useState("");
+
+  function handleKeyDown(e) {
     if (e.key === "Enter") {
-      onSearch(e.target.value.trim());
+      e.preventDefault();
+      onSearch(value.trim());
     }
   }
 
   return (
-    <div className="search-container">
+    <div className="pt-search-wrap">
       <input
         type="text"
-        placeholder="Buscar jugador..."
-        className="search-input"
-        onKeyDown={handleKey}
+        value={value}
+        onChange={(e) => setValue(e.target.value)}
+        onKeyDown={handleKeyDown}
+        placeholder="Buscar jugador (Enter)..."
+        className="pt-search-input"
       />
     </div>
   );
