@@ -28,13 +28,13 @@ function normalizeTierText(rawTier) {
 
 function getTierPillClass(tierText) {
   if (!tierText || tierText === "-") return "pill-empty";
-  if (tierText === "HT1" || tierText === "LT1") return "pill-t1";
+  if (tierText === "HT1" || tierText === "LT1" || tierText.endsWith("1")) return "pill-t1";
   if (tierText === "HT2") return "pill-ht2";
-  if (tierText === "LT2") return "pill-lt2";
+  if (tierText === "LT2" || tierText === "RLT2" || tierText.endsWith("2")) return "pill-lt2";
   if (tierText === "HT3") return "pill-ht3";
-  if (tierText === "LT3") return "pill-lt3";
-  if (tierText === "HT4" || tierText === "LT4") return "pill-t4";
-  if (tierText === "HT5" || tierText === "LT5") return "pill-t5";
+  if (tierText === "LT3" || tierText.endsWith("3")) return "pill-lt3";
+  if (tierText === "HT4" || tierText === "LT4" || tierText.endsWith("4")) return "pill-t4";
+  if (tierText === "HT5" || tierText === "LT5" || tierText.endsWith("5")) return "pill-t5";
   return "pill-slate";
 }
 
@@ -106,7 +106,11 @@ export default function ProfileModal({ player, modes, onClose }) {
 
             return (
               <div key={mode.key} className="pt-modal-tier-item">
-                <div className={`pt-modal-mode-circle ${isEmpty ? "empty" : ""}`}>
+                <div
+                  className={`pt-modal-mode-circle ${
+                    isEmpty ? "empty" : `mode-${pillClass}`
+                  }`}
+                >
                   <img src={mode.icon} alt={mode.label} />
                 </div>
                 <span className={`pt-modal-tier-pill ${pillClass}`}>
