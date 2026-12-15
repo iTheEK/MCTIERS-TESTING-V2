@@ -214,7 +214,7 @@ body {
 }
 
 /* ===========================
-   TABLA OVERALL
+   TABLA OVERALL Y FILAS
 =========================== */
 .pt-main {
   max-width: 1280px;
@@ -224,7 +224,7 @@ body {
 
 .pt-table-head {
   display: grid;
-  grid-template-columns: 185px 1fr 110px auto;
+  grid-template-columns: 196px 1fr 110px auto;
   gap: 16px;
   padding: 0 18px 10px;
   font-size: 11px;
@@ -241,60 +241,124 @@ body {
 
 .pt-row {
   display: grid;
-  grid-template-columns: 185px 1fr 110px auto;
+  grid-template-columns: 196px 1fr 110px auto;
   align-items: center;
   gap: 16px;
   background: #131822;
   border: 1px solid #1e2736;
   border-radius: 10px;
-  padding: 8px 18px 8px 0;
+  padding: 6px 18px 6px 6px;
   cursor: pointer;
-  overflow: hidden;
   transition: transform 0.12s ease, border-color 0.12s ease, background 0.12s ease;
 }
 
 .pt-row:hover {
-  background: #18202e;
-  border-color: #2f3d54;
+  background: #171f2c;
+  border-color: #2d3b52;
   transform: translateY(-1px);
 }
 
+/* ===========================
+   TOP 1, 2 Y 3: FONDO Y DESTELLO
+=========================== */
+.pt-row.top-1 {
+  background: linear-gradient(90deg, rgba(232, 183, 40, 0.14) 0%, #131822 42%);
+  border-color: rgba(232, 183, 40, 0.45);
+}
+
+.pt-row.top-2 {
+  background: linear-gradient(90deg, rgba(149, 160, 176, 0.13) 0%, #131822 42%);
+  border-color: rgba(149, 160, 176, 0.4);
+}
+
+.pt-row.top-3 {
+  background: linear-gradient(90deg, rgba(191, 113, 44, 0.14) 0%, #131822 42%);
+  border-color: rgba(191, 113, 44, 0.42);
+}
+
 .pt-rank-ribbon {
-  height: 62px;
+  position: relative;
+  height: 60px;
+  width: 192px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0 12px 0 18px;
-  background: #18202d;
-  border-top-right-radius: 28px;
-  border-bottom-right-radius: 8px;
+  padding: 0 26px 0 16px;
+  background: #222c3d;
+  border-radius: 8px;
+  clip-path: polygon(0 0, 100% 0, 86% 100%, 0% 100%);
+  overflow: hidden;
+  isolation: isolate;
 }
 
 .pt-rank-ribbon.top-1 {
-  background: linear-gradient(90deg, #e5aa17 0%, #c78b08 100%);
-  color: #ffffff;
+  background: linear-gradient(90deg, #e8b728 0%, #c89110 100%);
 }
 
 .pt-rank-ribbon.top-2 {
-  background: linear-gradient(90deg, #8b95a5 0%, #687282 100%);
-  color: #ffffff;
+  background: linear-gradient(90deg, #95a0b0 0%, #737e8f 100%);
 }
 
 .pt-rank-ribbon.top-3 {
-  background: linear-gradient(90deg, #b56d2a 0%, #8c4f18 100%);
-  color: #ffffff;
+  background: linear-gradient(90deg, #bf712c 0%, #945218 100%);
 }
 
 .pt-rank-num {
-  font-size: 20px;
+  position: relative;
+  z-index: 3;
+  font-size: 24px;
   font-weight: 900;
+  font-style: italic;
+  color: #ffffff;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
 }
 
 .pt-bust-img {
-  width: 52px;
-  height: 52px;
+  position: relative;
+  z-index: 3;
+  width: 56px;
+  height: 56px;
+  margin-right: 4px;
   object-fit: contain;
   image-rendering: pixelated;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.45));
+}
+
+/* Destello animado en Top 1, Top 2 y Top 3 */
+.pt-rank-ribbon.top-1::after,
+.pt-rank-ribbon.top-2::after,
+.pt-rank-ribbon.top-3::after {
+  content: "";
+  position: absolute;
+  top: -35%;
+  left: -45%;
+  width: 34px;
+  height: 170%;
+  background: rgba(255, 255, 255, 0.55);
+  box-shadow: 0 0 14px rgba(255, 255, 255, 0.45);
+  transform: rotate(22deg);
+  animation: ptSlashMove 2.6s ease-in-out infinite;
+  pointer-events: none;
+  z-index: 2;
+}
+
+@keyframes ptSlashMove {
+  0% {
+    left: -45%;
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.95;
+  }
+  55% {
+    left: 125%;
+    opacity: 0.95;
+  }
+  70%,
+  100% {
+    left: 125%;
+    opacity: 0;
+  }
 }
 
 .pt-player-meta {
