@@ -75,8 +75,8 @@ export default function App() {
         activeTab={activeTab}
         onSelectTab={setActiveTab}
         onSearch={handleSearch}
-        serverIp="peaktier.club"
-        discordUrl="https://discord.gg/"
+        serverIp="Coming soon"
+        discordUrl="https://discord.gg/Vrt3Cysu9"
       />
 
       <main className="pt-main">
