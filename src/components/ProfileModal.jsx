@@ -106,11 +106,7 @@ export default function ProfileModal({ player, modes, onClose }) {
 
             return (
               <div key={mode.key} className="pt-modal-tier-item">
-                <div
-                  className={`pt-modal-mode-circle ${
-                    isEmpty ? "empty" : `mode-${pillClass}`
-                  }`}
-                >
+                <div className={`pt-modal-mode-circle ${isEmpty ? "empty" : ""}`}>
                   <img src={mode.icon} alt={mode.label} />
                 </div>
                 <span className={`pt-modal-tier-pill ${pillClass}`}>
