@@ -819,57 +819,12 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  transition: border-color 0.15s ease, background 0.15s ease;
 }
 
 .pt-modal-mode-circle img {
   width: 18px;
   height: 18px;
   object-fit: contain;
-}
-
-.pt-modal-mode-circle.mode-pill-t1,
-.pt-modal-mode-circle.mode-pill-gold {
-  background: rgba(240, 185, 43, 0.14);
-  border-color: rgba(240, 185, 43, 0.34);
-}
-
-.pt-modal-mode-circle.mode-pill-ht2 {
-  background: rgba(145, 158, 178, 0.16);
-  border-color: rgba(167, 182, 204, 0.32);
-}
-
-.pt-modal-mode-circle.mode-pill-lt2,
-.pt-modal-mode-circle.mode-pill-silver {
-  background: rgba(110, 122, 142, 0.14);
-  border-color: rgba(138, 152, 176, 0.28);
-}
-
-.pt-modal-mode-circle.mode-pill-ht3 {
-  background: rgba(166, 106, 56, 0.16);
-  border-color: rgba(209, 136, 70, 0.34);
-}
-
-.pt-modal-mode-circle.mode-pill-lt3,
-.pt-modal-mode-circle.mode-pill-bronze {
-  background: rgba(122, 74, 38, 0.18);
-  border-color: rgba(176, 112, 62, 0.34);
-}
-
-.pt-modal-mode-circle.mode-pill-t4,
-.pt-modal-mode-circle.mode-pill-purple {
-  background: rgba(88, 92, 114, 0.14);
-  border-color: rgba(116, 122, 148, 0.26);
-}
-
-.pt-modal-mode-circle.mode-pill-t5 {
-  background: rgba(68, 72, 92, 0.14);
-  border-color: rgba(98, 104, 128, 0.24);
-}
-
-.pt-modal-mode-circle.mode-pill-slate {
-  background: rgba(118, 134, 158, 0.12);
-  border-color: rgba(118, 134, 158, 0.25);
 }
 
 .pt-modal-tier-pill {
@@ -883,7 +838,6 @@ body {
 .pt-modal-tier-pill.pill-empty {
   opacity: 0.45;
   background: #18202e;
-  border-color: #263145;
   color: #7c899e;
 }
 
