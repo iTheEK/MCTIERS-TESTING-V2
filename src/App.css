@@ -467,24 +467,46 @@ body {
   border-radius: 4px;
 }
 
+/* ===========================
+   COLORES DE PÍLDORAS DE TIER
+=========================== */
+.pill-t1,
 .pill-gold {
-  background: rgba(240, 185, 43, 0.2);
-  color: #ffd15c;
+  background: rgba(240, 185, 43, 0.24);
+  color: #ffd55e;
 }
 
+.pill-ht2 {
+  background: rgba(145, 158, 178, 0.34);
+  color: #e6edf7;
+}
+
+.pill-lt2,
 .pill-silver {
-  background: rgba(167, 182, 204, 0.2);
-  color: #d3deed;
+  background: rgba(110, 122, 142, 0.28);
+  color: #c7d1e0;
 }
 
+.pill-ht3 {
+  background: rgba(166, 106, 56, 0.34);
+  color: #f4a468;
+}
+
+.pill-lt3,
 .pill-bronze {
-  background: rgba(209, 136, 70, 0.22);
-  color: #f0a45d;
+  background: rgba(122, 74, 38, 0.36);
+  color: #e28e52;
 }
 
+.pill-t4,
 .pill-purple {
-  background: rgba(154, 108, 224, 0.22);
-  color: #c59eff;
+  background: rgba(88, 92, 114, 0.28);
+  color: #a9b0c6;
+}
+
+.pill-t5 {
+  background: rgba(68, 72, 92, 0.28);
+  color: #939ab0;
 }
 
 .pill-slate {
@@ -810,12 +832,10 @@ body {
   font-weight: 800;
   padding: 2px 6px;
   border-radius: 5px;
-  background: rgba(234, 179, 8, 0.2);
-  color: #ffd15c;
 }
 
 .pt-modal-mode-circle.empty,
-.pt-modal-tier-pill.empty {
+.pt-modal-tier-pill.pill-empty {
   opacity: 0.45;
   background: #18202e;
   color: #7c899e;
