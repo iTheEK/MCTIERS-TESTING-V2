@@ -225,12 +225,23 @@ body {
 .pt-table-head {
   display: grid;
   grid-template-columns: 196px 1fr 110px auto;
+  align-items: center;
   gap: 16px;
-  padding: 0 18px 10px;
+  padding: 0 18px 10px 6px;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.8px;
   color: #7d899e;
+}
+
+.pt-table-head .col-region {
+  text-align: center;
+}
+
+.pt-region-cell {
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .pt-rows-list {
