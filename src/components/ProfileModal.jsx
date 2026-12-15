@@ -51,7 +51,7 @@ export default function ProfileModal({ player, modes, onClose }) {
           ✕
         </button>
 
-        <div className="pt-modal-avatar-ring">
+        <div className={`pt-modal-avatar-ring ${rankClass}`}>
           <img
             src={`https://render.crafty.gg/3d/bust/${encodeURIComponent(
               player.name
