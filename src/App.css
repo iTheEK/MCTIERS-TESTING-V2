@@ -651,12 +651,32 @@ body {
   height: 104px;
   margin: 0 auto 12px;
   border-radius: 50%;
-  border: 3px solid #eab308;
+  border: 3px solid #35445e;
   background: #0d1118;
   display: flex;
   align-items: center;
   justify-content: center;
   overflow: hidden;
+}
+
+.pt-modal-avatar-ring.top-1 {
+  border-color: #e8b728;
+  box-shadow: 0 0 14px rgba(232, 183, 40, 0.25);
+}
+
+.pt-modal-avatar-ring.top-2 {
+  border-color: #95a0b0;
+  box-shadow: 0 0 12px rgba(149, 160, 176, 0.2);
+}
+
+.pt-modal-avatar-ring.top-3 {
+  border-color: #bf712c;
+  box-shadow: 0 0 12px rgba(191, 113, 44, 0.2);
+}
+
+.pt-modal-avatar-ring.rank-default {
+  border-color: #35445e;
+  box-shadow: none;
 }
 
 .pt-modal-avatar {
