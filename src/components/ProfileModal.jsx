@@ -30,6 +30,15 @@ export default function ProfileModal({ player, modes, onClose }) {
   const rankTitle = getRankTitle(player.points);
   const fullRegion = getRegionFullName(player.region);
 
+  const rankClass =
+    player.rank === 1
+      ? "top-1"
+      : player.rank === 2
+      ? "top-2"
+      : player.rank === 3
+      ? "top-3"
+      : "rank-default";
+
   return (
     <div className="pt-modal-backdrop" onClick={onClose}>
       <div className="pt-modal-card" onClick={(e) => e.stopPropagation()}>
@@ -68,7 +77,7 @@ export default function ProfileModal({ player, modes, onClose }) {
         </a>
 
         <div className="pt-modal-section-label">POSITION</div>
-        <div className="pt-position-banner">
+        <div className={`pt-position-banner ${rankClass}`}>
           <span className="pt-pos-num">{player.rank}.</span>
           <span className="pt-pos-trophy">🏆</span>
           <span className="pt-pos-text">
