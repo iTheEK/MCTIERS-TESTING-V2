@@ -718,10 +718,30 @@ body {
   gap: 10px;
   padding: 12px 14px;
   border-radius: 10px;
-  background: linear-gradient(90deg, #eab308 0%, #c28b06 100%);
-  color: #111622;
+  background: #222c3d;
+  color: #ffffff;
   font-weight: 900;
   margin-bottom: 18px;
+}
+
+.pt-position-banner.top-1 {
+  background: linear-gradient(90deg, #e8b728 0%, #c89110 100%);
+  color: #111622;
+}
+
+.pt-position-banner.top-2 {
+  background: linear-gradient(90deg, #95a0b0 0%, #737e8f 100%);
+  color: #111622;
+}
+
+.pt-position-banner.top-3 {
+  background: linear-gradient(90deg, #bf712c 0%, #945218 100%);
+  color: #ffffff;
+}
+
+.pt-position-banner.rank-default {
+  background: #222c3d;
+  color: #ffffff;
 }
 
 .pt-pos-num {
