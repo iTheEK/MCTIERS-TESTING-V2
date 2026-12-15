@@ -1,70 +1,99 @@
 import React from "react";
+import { getTierPoints } from "../utils/points";
 
-export default function ProfileModal({ player, onClose }) {
-  const icons = {
-    UHC: "/icons/uhc.png",
-    SWORD: "/icons/sword.png",
-    AXE: "/icons/axe.png",
-    DIAPOT: "/icons/diapot.png",
-    NETHPOT: "/icons/nethpot.png",
-    MAZO: "/icons/mazo.png",
-    CRYSTAL: "/icons/crystal.png",
-    SMP: "/icons/smp.png",
+function getRankTitle(points) {
+  if (points >= 120) return "Combat Grandmaster";
+  if (points >= 60) return "Combat Master";
+  if (points >= 25) return "Combat Ace";
+  if (points >= 10) return "Combat Specialist";
+  return "Combat Cadet";
+}
+
+function getRegionFullName(regionCode) {
+  const map = {
+    NA: "North America",
+    EU: "Europe",
+    SA: "South America",
+    AS: "Asia",
+    GLOBAL: "Global",
   };
+  return map[(regionCode || "").toUpperCase()] || regionCode || "Global";
+}
 
-  const modeList = [
-    "UHC", "SWORD", "AXE", "DIAPOT",
-    "NETHPOT", "MAZO", "CRYSTAL", "SMP",
-  ];
+function normalizeTierText(rawTier) {
+  const clean = (rawTier || "").trim().toUpperCase();
+  if (!clean || clean === "-" || getTierPoints(clean) === 0) return "-";
+  return clean;
+}
+
+export default function ProfileModal({ player, modes, onClose }) {
+  const rankTitle = getRankTitle(player.points);
+  const fullRegion = getRegionFullName(player.region);
 
   return (
-    <div className="pm-backdrop" onClick={onClose}>
-      <div className="pm-card" onClick={(e) => e.stopPropagation()}>
+    <div className="pt-modal-backdrop" onClick={onClose}>
+      <div className="pt-modal-card" onClick={(e) => e.stopPropagation()}>
+        <button
+          type="button"
+          className="pt-modal-close"
+          onClick={onClose}
+          aria-label="Cerrar"
+        >
+          ✕
+        </button>
 
-        {/* AVATAR */}
-<img
-  src={`https://render.crafty.gg/3d/bust/${player.name}`}
-  className={`pm-avatar ${
-    player.rank <= 3 ? `rank-${player.rank}` : "default-rank"
-  }`}
-/>
+        <div className="pt-modal-avatar-ring">
+          <img
+            src={`https://render.crafty.gg/3d/bust/${encodeURIComponent(
+              player.name
+            )}`}
+            alt={player.name}
+            className="pt-modal-avatar"
+          />
+        </div>
 
-        {/* NOMBRE */}
-        <h2 className="pm-name">{player.name}</h2>
+        <h2 className="pt-modal-name">{player.name}</h2>
 
-        {/* ÚNICO BANNER (COLOR DEL RANK + DESTELLO + OVERALL) */}
-        <div className={`pm-rank-banner rank-${player.rank}`}>
-          <span className="pm-rank-number">{player.rank}.</span>
-          <span className="pm-rank-trophy">🏆</span>
-          <span className="pm-rank-text">
+        <div className="pt-modal-title-badge">◆ {rankTitle}</div>
+
+        <div className="pt-modal-region">{fullRegion}</div>
+
+        <a
+          href={`https://namemc.com/profile/${encodeURIComponent(player.name)}`}
+          target="_blank"
+          rel="noreferrer"
+          className="pt-namemc-btn"
+        >
+          NameMC ↗
+        </a>
+
+        <div className="pt-modal-section-label">POSITION</div>
+        <div className="pt-position-banner">
+          <span className="pt-pos-num">{player.rank}.</span>
+          <span className="pt-pos-trophy">🏆</span>
+          <span className="pt-pos-text">
             OVERALL ({player.points} points)
           </span>
         </div>
 
-        {/* MODALIDADES */}
-        <div className="pm-modes">
-          {modeList.map((mode) => {
-            const tier = player.modes?.[mode] || "";
-            const cls = tier ? tier.trim().toLowerCase() : "";
+        <div className="pt-modal-section-label">TIERS</div>
+        <div className="pt-modal-tiers-grid">
+          {modes.map((mode) => {
+            const tierText = normalizeTierText(player.modes?.[mode.key]);
+            const isEmpty = tierText === "-";
 
             return (
-              <div key={mode} className="pm-mode-item">
-
-                {/* ICONO */}
-                <div className={`pm-icon-circle ${cls}`}>
-                  <img src={icons[mode]} className="pm-mode-icon" />
+              <div key={mode.key} className="pt-modal-tier-item">
+                <div className={`pt-modal-mode-circle ${isEmpty ? "empty" : ""}`}>
+                  <img src={mode.icon} alt={mode.label} />
                 </div>
-
-                {/* CÍRCULO DEL TIER */}
-                <div className={`pm-tier-circle ${cls}`}>
-                  <span className={`pm-tier-text ${cls}`}>{tier}</span>
-                </div>
-
+                <span className={`pt-modal-tier-pill ${isEmpty ? "empty" : ""}`}>
+                  {tierText}
+                </span>
               </div>
             );
           })}
         </div>
-
       </div>
     </div>
   );
