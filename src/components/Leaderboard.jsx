@@ -9,24 +9,16 @@ function getRankTitle(points) {
   return { label: "Combat Cadet", cls: "tier-bronze" };
 }
 
-function getTierBadgeClass(tier) {
-  const clean = (tier || "").trim().toUpperCase();
-  if (clean === "HT1" || clean === "LT1" || clean === "RHT1" || clean === "RLT1") {
-    return "pill-gold";
-  }
-  if (clean === "HT2" || clean === "LT2" || clean === "RHT2" || clean === "RLT2") {
-    return "pill-silver";
-  }
-  if (clean === "HT3" || clean === "LT3") {
-    return "pill-bronze";
-  }
-  if (clean === "HT4" || clean === "LT4") {
-    return "pill-purple";
-  }
-  if (clean === "HT5" || clean === "LT5") {
-    return "pill-slate";
-  }
-  return "pill-empty";
+function getTierPillClass(tierText) {
+  if (!tierText || tierText === "-") return "pill-empty";
+  if (tierText === "HT1" || tierText === "LT1" || tierText.endsWith("1")) return "pill-t1";
+  if (tierText === "HT2") return "pill-ht2";
+  if (tierText === "LT2" || tierText === "RLT2" || tierText.endsWith("2")) return "pill-lt2";
+  if (tierText === "HT3") return "pill-ht3";
+  if (tierText === "LT3" || tierText.endsWith("3")) return "pill-lt3";
+  if (tierText === "HT4" || tierText === "LT4" || tierText.endsWith("4")) return "pill-t4";
+  if (tierText === "HT5" || tierText === "LT5" || tierText.endsWith("5")) return "pill-t5";
+  return "pill-slate";
 }
 
 function normalizeTierText(rawTier) {
@@ -98,12 +90,12 @@ export default function Leaderboard({ players, modes, onSelectPlayer }) {
               <div className="pt-tiers-cell">
                 {orderedModes.map((mode) => {
                   const tierText = normalizeTierText(player.modes?.[mode.key]);
-                  const pillCls =
-                    tierText === "-" ? "pill-empty" : getTierBadgeClass(tierText);
+                  const isEmpty = tierText === "-";
+                  const pillCls = getTierPillClass(tierText);
 
                   return (
                     <div key={mode.key} className="pt-tier-chip" title={mode.label}>
-                      <div className={`pt-chip-icon ${pillCls}`}>
+                      <div className={`pt-chip-icon ${isEmpty ? "empty" : ""}`}>
                         <img src={mode.icon} alt={mode.label} />
                       </div>
                       <span className={`pt-chip-text ${pillCls}`}>
