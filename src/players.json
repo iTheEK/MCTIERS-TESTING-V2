@@ -1515,14 +1515,14 @@
     "name": "zyeks",
     "region": "NA",
     "modes": {
-      "UHC": "HT1",
-      "SWORD": "LT1",
-      "AXE": "HT2",
-      "DIAPOT": "LT2",
-      "NETHPOT": "HT3",
-      "MAZO": "LT3",
-      "CRYSTAL": "HT4",
-      "SMP": "RLT2"
+      "UHC": "HT4",
+      "SWORD": "LT4",
+      "AXE": "-",
+      "DIAPOT": "-",
+      "NETHPOT": "HT4",
+      "MAZO": "HT5",
+      "CRYSTAL": "LT4",
+      "SMP": "-"
     }
   },
   {
