@@ -16,6 +16,7 @@ const MODES = [
   { key: "MAZO", label: "Mazo", icon: "/icons/mazo.png" },
   { key: "CRYSTAL", label: "Crystal", icon: "/icons/crystal.png" },
   { key: "SMP", label: "SMP", icon: "/icons/smp.png" },
+  { key: "SPEAR", label: "Spear", icon: "/icons/spear.png" },
 ];
 
 export default function App() {
