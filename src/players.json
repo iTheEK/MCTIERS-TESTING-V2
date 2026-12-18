@@ -3,30 +3,30 @@
     "name": "zyeks",
     "region": "NA",
     "modes": {
-      "UHC": "LT3",
+      "UHC": "HT4",
       "SWORD": "HT4",
       "AXE": "-",
       "DIAPOT": "-",
-      "NETHPOT": "-",
-      "MAZO": "-",
-      "CRYSTAL": "-",
-      "SMP": "-"
-      "Spear": "-"
+      "NETHPOT": "HT4",
+      "MAZO": "HT5",
+      "CRYSTAL": "LT4",
+      "SMP": "-",
+      "SPEAR": "-"
     }
   },
-    {
+  {
     "name": "ImHenry__",
     "region": "NA",
     "modes": {
-      "UHC": "-",
-      "SWORD": "-",
-      "AXE": "-",
-      "DIAPOT": "-",
+      "UHC": "HT5",
+      "SWORD": "HT4",
+      "AXE": "HT4",
+      "DIAPOT": "HT4",
       "NETHPOT": "-",
-      "MAZO": "-",
-      "CRYSTAL": "-",
-      "SMP": "-"
-      "Spear": "LT3"
+      "MAZO": "HT4",
+      "CRYSTAL": "LT3",
+      "SMP": "-",
+      "SPEAR": "-"
     }
- }
+  }
 ]
