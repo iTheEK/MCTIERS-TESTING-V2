@@ -1,3 +1,30 @@
 [
-  
+  {
+    "name": "zyeks",
+    "region": "NA",
+    "modes": {
+      "UHC": "LT3",
+      "SWORD": "HT4",
+      "AXE": "-",
+      "DIAPOT": "-",
+      "NETHPOT": "-",
+      "MAZO": "-",
+      "CRYSTAL": "-",
+      "SMP": "-"
+    }
+  },
+    {
+    "name": "ImHenry__",
+    "region": "NA",
+    "modes": {
+      "UHC": "-",
+      "SWORD": "-",
+      "AXE": "-",
+      "DIAPOT": "-",
+      "NETHPOT": "-",
+      "MAZO": "-",
+      "CRYSTAL": "-",
+      "SMP": "-"
+    }
+ }
 ]
