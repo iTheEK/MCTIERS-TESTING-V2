@@ -3,13 +3,13 @@
     "name": "zyeks",
     "region": "NA",
     "modes": {
-      "UHC": "HT4",
+      "UHC": "LT3",
       "SWORD": "HT4",
       "AXE": "-",
       "DIAPOT": "-",
-      "NETHPOT": "HT4",
-      "MAZO": "HT5",
-      "CRYSTAL": "LT4",
+      "NETHPOT": "-",
+      "MAZO": "-",
+      "CRYSTAL": "-",
       "SMP": "-",
       "SPEAR": "-"
     }
@@ -18,15 +18,15 @@
     "name": "ImHenry__",
     "region": "NA",
     "modes": {
-      "UHC": "HT5",
-      "SWORD": "HT4",
-      "AXE": "HT4",
-      "DIAPOT": "HT4",
+      "UHC": "-",
+      "SWORD": "-",
+      "AXE": "-",
+      "DIAPOT": "-",
       "NETHPOT": "-",
-      "MAZO": "HT4",
-      "CRYSTAL": "LT3",
+      "MAZO": "-",
+      "CRYSTAL": "-",
       "SMP": "-",
-      "SPEAR": "-"
+      "SPEAR": "LT3"
     }
   }
 ]
