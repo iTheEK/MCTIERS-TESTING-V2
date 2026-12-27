@@ -1,5 +1,20 @@
 [
   {
+    "name": "NovaJoe",
+    "region": "NA",
+    "modes": {
+      "UHC": "-",
+      "SWORD": "-",
+      "AXE": "-",
+      "DIAPOT": "-",
+      "NETHPOT": "-",
+      "MAZO": "-",
+      "CRYSTAL": "-",
+      "SMP": "-",
+      "SPEAR": "LT4"
+    }
+  },
+  {
     "name": "zyeks",
     "region": "NA",
     "modes": {
