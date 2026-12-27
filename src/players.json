@@ -1,4 +1,19 @@
 [
+    {
+    "name": "GatoGanson",
+    "region": "NA",
+    "modes": {
+      "UHC": "LT3",
+      "SWORD": "-",
+      "AXE": "-",
+      "DIAPOT": "-",
+      "NETHPOT": "-",
+      "MAZO": "-",
+      "CRYSTAL": "-",
+      "SMP": "-",
+      "SPEAR": "-"
+    }
+  },
   {
     "name": "NovaJoe",
     "region": "NA",
