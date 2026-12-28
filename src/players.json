@@ -1,4 +1,19 @@
 [
+        {
+    "name": "XzTLow",
+    "region": "SA",
+    "modes": {
+      "UHC": "-",
+      "SWORD": "-",
+      "AXE": "-",
+      "DIAPOT": "-",
+      "NETHPOT": "-",
+      "MAZO": "-",
+      "CRYSTAL": "-",
+      "SMP": "-",
+      "SPEAR": "HT5"
+    }
+  },
       {
     "name": "Kevlali",
     "region": "NA",
