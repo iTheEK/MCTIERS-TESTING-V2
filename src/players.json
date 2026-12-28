@@ -1,4 +1,19 @@
 [
+          {
+    "name": "Another_random2",
+    "region": "SA",
+    "modes": {
+      "UHC": "-",
+      "SWORD": "-",
+      "AXE": "-",
+      "DIAPOT": "-",
+      "NETHPOT": "-",
+      "MAZO": "-",
+      "CRYSTAL": "-",
+      "SMP": "-",
+      "SPEAR": "HT5"
+    }
+  },
         {
     "name": "XzTLow",
     "region": "SA",
