@@ -1,4 +1,19 @@
 [
+      {
+    "name": "Kevlali",
+    "region": "NA",
+    "modes": {
+      "UHC": "LT3",
+      "SWORD": "-",
+      "AXE": "-",
+      "DIAPOT": "-",
+      "NETHPOT": "-",
+      "MAZO": "-",
+      "CRYSTAL": "-",
+      "SMP": "-",
+      "SPEAR": "-"
+    }
+  },
     {
     "name": "GatoGanson",
     "region": "NA",
